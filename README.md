@@ -1,16 +1,16 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Brad Wang — MedTech QMS & GDP × Python / AI Validation" width="100%" />
+  <img src="./assets/banner.svg" alt="Brad Wang — MedTech QMS &amp; GDP × Python / AI Validation" width="100%" />
 </p>
 
 <p align="center">
   <a href="mailto:seven5524@gmail.com">
-    <img src="https://img.shields.io/badge/Email-seven5524%40gmail.com-0D1421?style=flat-square&logo=gmail&logoColor=22D3EE&labelColor=070B12" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-seven5524%40gmail.com-334155?style=flat-square&logo=gmail&logoColor=7DD3FC&labelColor=1E293B" alt="Email" />
   </a>
   <a href="https://github.com/Brad0313/BradPortfolio">
-    <img src="https://img.shields.io/badge/Portfolio-BradPortfolio-0D1421?style=flat-square&logo=github&logoColor=22D3EE&labelColor=070B12" alt="BradPortfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-BradPortfolio-334155?style=flat-square&logo=github&logoColor=7DD3FC&labelColor=1E293B" alt="BradPortfolio" />
   </a>
   <a href="https://medical-qms-gdp-demo.onrender.com">
-    <img src="https://img.shields.io/badge/Flagship%20Demo-QMS%20%26%20GDP%20Traceability-22D3EE?style=flat-square&logo=flask&logoColor=070B12&labelColor=0D1421" alt="Flagship Demo" />
+    <img src="https://img.shields.io/badge/Flagship%20Demo-QMS%20%26%20GDP%20Traceability-0E7490?style=flat-square&logo=flask&logoColor=E0F2FE&labelColor=1E293B" alt="Flagship Demo" />
   </a>
 </p>
 
@@ -46,28 +46,28 @@
 ### `03 // DUAL-TRACK STACK & STANDARDS`
 
 #### MedTech Quality, Regulatory & Validation 醫療器材品質與法規
-![QMS](https://img.shields.io/badge/Medical_Device-QMS-0D1421?style=flat-square&labelColor=070B12&color=22D3EE)
-![GDP](https://img.shields.io/badge/Medical_Device-GDP-0D1421?style=flat-square&labelColor=070B12&color=22D3EE)
-![ISO 13485](https://img.shields.io/badge/ISO-13485_Auditor-0D1421?style=flat-square&labelColor=070B12&color=22D3EE)
-![ISO 17025](https://img.shields.io/badge/ISO%2FIEC-17025%3A2017_Auditor-0D1421?style=flat-square&labelColor=070B12&color=22D3EE)
-![ISO 14971](https://img.shields.io/badge/ISO-14971%3A2019_Risk_Mgmt-0D1421?style=flat-square&labelColor=070B12&color=22D3EE)
-![Usability](https://img.shields.io/badge/Usability-Engineering-0D1421?style=flat-square&labelColor=070B12&color=22D3EE)
-![Sterilization](https://img.shields.io/badge/ISO_11137%2F11135-Sterilization_Validation-0D1421?style=flat-square&labelColor=070B12&color=22D3EE)
-![CAPA](https://img.shields.io/badge/Quality-CAPA_%26_FMEA-0D1421?style=flat-square&labelColor=070B12&color=22D3EE)
+![QMS](https://img.shields.io/badge/Medical_Device-QMS-0E7490?style=flat-square&labelColor=1E293B)
+![GDP](https://img.shields.io/badge/Medical_Device-GDP-0E7490?style=flat-square&labelColor=1E293B)
+![ISO 13485](https://img.shields.io/badge/ISO-13485_Auditor-0E7490?style=flat-square&labelColor=1E293B)
+![ISO 17025](https://img.shields.io/badge/ISO%2FIEC-17025%3A2017_Auditor-0E7490?style=flat-square&labelColor=1E293B)
+![ISO 14971](https://img.shields.io/badge/ISO-14971%3A2019_Risk_Mgmt-0E7490?style=flat-square&labelColor=1E293B)
+![Usability](https://img.shields.io/badge/Usability-Engineering-0E7490?style=flat-square&labelColor=1E293B)
+![Sterilization](https://img.shields.io/badge/ISO_11137%2F11135-Sterilization_Validation-0E7490?style=flat-square&labelColor=1E293B)
+![CAPA](https://img.shields.io/badge/Quality-CAPA_%26_FMEA-0E7490?style=flat-square&labelColor=1E293B)
 
 #### Software Engineering, AI & Testing 軟體開發、AI 與測試驗證
-![Python](https://img.shields.io/badge/Python-0D1421?style=flat-square&logo=python&logoColor=22D3EE)
-![Flask](https://img.shields.io/badge/Flask-0D1421?style=flat-square&logo=flask&logoColor=22D3EE)
-![FastAPI](https://img.shields.io/badge/FastAPI-0D1421?style=flat-square&logo=fastapi&logoColor=22D3EE)
-![Django](https://img.shields.io/badge/Django-0D1421?style=flat-square&logo=django&logoColor=22D3EE)
-![Flutter](https://img.shields.io/badge/Flutter_%2F_Dart-0D1421?style=flat-square&logo=flutter&logoColor=22D3EE)
-![TensorFlow](https://img.shields.io/badge/TensorFlow_%2F_TFLite-0D1421?style=flat-square&logo=tensorflow&logoColor=22D3EE)
-![ONNX](https://img.shields.io/badge/ONNX_Runtime-0D1421?style=flat-square&logo=onnx&logoColor=22D3EE)
-![OpenCV](https://img.shields.io/badge/OpenCV_%2F_MediaPipe-0D1421?style=flat-square&logo=opencv&logoColor=22D3EE)
-![SQL](https://img.shields.io/badge/SQL_%2F_MySQL_%2F_SQLite-0D1421?style=flat-square&logo=sqlite&logoColor=22D3EE)
-![Docker](https://img.shields.io/badge/Docker-0D1421?style=flat-square&logo=docker&logoColor=22D3EE)
-![Git](https://img.shields.io/badge/Git_%2F_GitHub-0D1421?style=flat-square&logo=git&logoColor=22D3EE)
-![Testing](https://img.shields.io/badge/SQA_%2F_V%26V-Automated_Testing-0D1421?style=flat-square&labelColor=070B12&color=34D399)
+![Python](https://img.shields.io/badge/Python-334155?style=flat-square&logo=python&logoColor=7DD3FC)
+![Flask](https://img.shields.io/badge/Flask-334155?style=flat-square&logo=flask&logoColor=7DD3FC)
+![FastAPI](https://img.shields.io/badge/FastAPI-334155?style=flat-square&logo=fastapi&logoColor=7DD3FC)
+![Django](https://img.shields.io/badge/Django-334155?style=flat-square&logo=django&logoColor=7DD3FC)
+![Flutter](https://img.shields.io/badge/Flutter_%2F_Dart-334155?style=flat-square&logo=flutter&logoColor=7DD3FC)
+![TensorFlow](https://img.shields.io/badge/TensorFlow_%2F_TFLite-334155?style=flat-square&logo=tensorflow&logoColor=7DD3FC)
+![ONNX](https://img.shields.io/badge/ONNX_Runtime-334155?style=flat-square&logo=onnx&logoColor=7DD3FC)
+![OpenCV](https://img.shields.io/badge/OpenCV_%2F_MediaPipe-334155?style=flat-square&logo=opencv&logoColor=7DD3FC)
+![SQL](https://img.shields.io/badge/SQL_%2F_MySQL_%2F_SQLite-334155?style=flat-square&logo=sqlite&logoColor=7DD3FC)
+![Docker](https://img.shields.io/badge/Docker-334155?style=flat-square&logo=docker&logoColor=7DD3FC)
+![Git](https://img.shields.io/badge/Git_%2F_GitHub-334155?style=flat-square&logo=git&logoColor=7DD3FC)
+![Testing](https://img.shields.io/badge/SQA_%2F_V%26V-Automated_Testing-0F766E?style=flat-square&labelColor=1E293B)
 
 ---
 
