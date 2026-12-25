@@ -32,8 +32,8 @@
 
 | Project 專案 | Focus 核心定位 | Key Engineering & Validation Highlights 實作與驗證亮點 | Links 連結 |
 | :--- | :--- | :--- | :--- |
-| **醫療器材品質檢驗與批次流向追溯系統**<br/>*MedTech QMS & GDP Traceability* | `Python` `Flask` `SQLite`<br/>`GDP / QMS` `Audit Trail` | 解決 GDP 紙本追溯斷層：IQC/OQC 1:1 Word 原表鏡像匯出、物流託運單號保守配對、SOP 條文擷取與人工覆核、**匯入不靜默覆寫、Audit Trail、刪除填因＋JSON 快照封存、編號鎖定防重複** | [Live Demo](https://medical-qms-gdp-demo.onrender.com) · [Repo](https://github.com/Brad0313/GDP) |
-| **FaceAI 算你好命**<br/>*Cross-Platform Facial Analysis* | `FastAPI` `OpenCV` `MediaPipe`<br/>`ONNX` `Docker` | 468 臉部關鍵點＋3D 姿態防呆校正、5 組 MobileNetV2 轉 ONNX 推論、雙人視覺契合度（VCS）演算法、中文 PDF 報表與 Docker 雲端部署 | [Live Demo](https://faceai-web.onrender.com) · [Repo](https://github.com/Brad0313/FaceAI-Facial-Analysis) |
+| **醫療器材品質檢驗與批次流向追溯系統**<br/>*MedTech QMS & GDP Traceability* | `Python` `Flask` `SQLite`<br/>`GDP / QMS` `Audit Trail` | 解決 GDP 紙本追溯斷層：IQC/OQC 1:1 Word 原表鏡像匯出、物流託運單號保守配對、SOP 條文擷取與人工覆核、**匯入不靜默覆寫、Audit Trail、刪除填因＋JSON 快照封存、編號鎖定防重複** | [Live Demo](https://medical-qms-gdp-demo.onrender.com) |
+| **FaceAI 算你好命**<br/>*Cross-Platform Facial Analysis* | `FastAPI` `OpenCV` `MediaPipe`<br/>`ONNX` `Docker` | 468 臉部關鍵點＋3D 姿態防呆校正、5 組 MobileNetV2 轉 ONNX 推論、雙人視覺契合度（VCS）演算法、中文 PDF 報表與 Docker 雲端部署 | [Live Demo](https://faceai-web.onrender.com) |
 | **AI 健康管家**<br/>*Offline Health Risk Assessment* | `Flutter` `Dart` `TensorFlow`<br/>`TFLite` `Automated Test` | 100% 裝置端離線推論（Android / iOS / Web）；實作 **10 項生理指標範圍與跨欄位防呆驗證**（如舒張壓 < 收縮壓）及 **15 項單元／Widget 自動化測試（零警告）** | [Live Demo](https://brad0313.github.io/flutter-health-ai-demo/) · [Repo](https://github.com/Brad0313/flutter-health-ai-demo) |
 | **MNIST 手寫數字辨識系統**<br/>*Offline Digit Recognizer* | `Flutter` `Dart` `MLP`<br/>`GitHub Pages` | 純前端離線 MLP 推論引擎與即時信心度視覺化，完整端到端訓練與權重部署 | [Live Demo](https://brad0313.github.io/flutter-mnist-demo/) · [Repo](https://github.com/Brad0313/flutter-mnist-demo) |
 | **心情&感受分享平台**<br/>*Django Full-Stack Web* | `Python` `Django` `SQLite`<br/>`PythonAnywhere` | 會員認證、文章 CRUD、Django ORM、環境變數機密管理與 PythonAnywhere WSGI 雲端部署排錯 | [Live Demo](https://brad313.pythonanywhere.com) |
