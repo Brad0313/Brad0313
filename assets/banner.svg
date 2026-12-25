@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Brad Wang - MedTech QMS & GDP x Python / AI Validation">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B12" />
+      <stop offset="55%" stop-color="#0B1322" />
+      <stop offset="100%" stop-color="#070B12" />
+    </linearGradient>
+
+    <radialGradient id="cyanGlow" cx="78%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.18" />
+      <stop offset="55%" stop-color="#22D3EE" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="leftGlow" cx="15%" cy="85%" r="40%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="techGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94A3B8" stroke-opacity="0.07" stroke-width="1" />
+    </pattern>
+
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.95" />
+      <stop offset="60%" stop-color="#22D3EE" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="300" rx="16" fill="url(#techGrid)" />
+  <rect width="1200" height="300" rx="16" fill="url(#cyanGlow)" />
+  <rect width="1200" height="300" rx="16" fill="url(#leftGlow)" />
+  <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="15.5" fill="none" stroke="#94A3B8" stroke-opacity="0.18" stroke-width="1.5" />
+
+  <!-- Corner Precision Brackets -->
+  <path d="M 28 46 L 28 28 L 46 28" fill="none" stroke="#22D3EE" stroke-opacity="0.65" stroke-width="2" stroke-linecap="round" />
+  <path d="M 1154 28 L 1172 28 L 1172 46" fill="none" stroke="#22D3EE" stroke-opacity="0.65" stroke-width="2" stroke-linecap="round" />
+  <path d="M 28 254 L 28 272 L 46 272" fill="none" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round" />
+  <path d="M 1154 272 L 1172 272 L 1172 254" fill="none" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round" />
+
+  <!-- Status Pill -->
+  <rect x="64" y="46" width="448" height="30" rx="15" fill="#22D3EE" fill-opacity="0.10" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="1" />
+  <circle cx="84" cy="61" r="4.5" fill="#34D399" />
+  <text x="100" y="65.5" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="1.2">MEDTECH QMS &amp; GDP  ×  PYTHON / AI VALIDATION</text>
+
+  <!-- Main Name -->
+  <text x="64" y="136" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans TC', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="0.5">Brad Wang</text>
+  <text x="312" y="134" fill="#94A3B8" font-family="'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="30" font-weight="500">王昱勳</text>
+
+  <!-- Accent Divider -->
+  <rect x="64" y="154" width="520" height="2" rx="1" fill="url(#accentLine)" />
+
+  <!-- Tagline -->
+  <text x="64" y="190" fill="#CBD5E1" font-family="'Noto Sans TC', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="500">懂醫療器材法規，也寫得出可追溯系統與自動化測試</text>
+  <text x="64" y="216" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">Bridging Medical Device Regulations with Traceable Software &amp; Automated Validation</text>
+
+  <!-- Right-side Minimalist Telemetry Box -->
+  <rect x="830" y="48" width="306" height="170" rx="12" fill="#060A11" fill-opacity="0.88" stroke="#94A3B8" stroke-opacity="0.18" stroke-width="1" />
+  <circle cx="850" cy="68" r="3.5" fill="#64748B" />
+  <circle cx="863" cy="68" r="3.5" fill="#64748B" />
+  <circle cx="876" cy="68" r="3.5" fill="#64748B" />
+  <text x="1116" y="72" text-anchor="end" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">● INTEGRITY OK</text>
+  <line x1="846" y1="84" x2="1120" y2="84" stroke="#94A3B8" stroke-opacity="0.14" stroke-width="1" />
+
+  <text x="848" y="110" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">QMS / GDP</text>
+  <text x="944" y="110" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">10+ yrs · 11 Audits</text>
+
+  <text x="848" y="138" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">ISO 17025</text>
+  <text x="944" y="138" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">1st-Attempt Certified</text>
+
+  <text x="848" y="166" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">ISO 14971</text>
+  <text x="944" y="166" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Risk &amp; Usability Eng.</text>
+
+  <text x="848" y="194" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">PYTHON/AI</text>
+  <text x="944" y="194" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Traceability &amp; V&amp;V</text>
+
+  <!-- Bottom Metrics Bar -->
+  <line x1="64" y1="244" x2="1136" y2="244" stroke="#94A3B8" stroke-opacity="0.14" stroke-width="1" />
+  <text x="64" y="268" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">ISO 13485 · ISO/IEC 17025:2017 · ISO 14971:2019 · ISO 11137/11135 · QMS &amp; GDP</text>
+  <text x="1136" y="268" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">New Taipei City, Taiwan</text>
+</svg>
